@@ -1,6 +1,6 @@
 
-I am master
-I am Payemnt
+i am master
+i am login
 
 
 
